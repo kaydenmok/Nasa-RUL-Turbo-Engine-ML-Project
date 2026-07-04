@@ -34,7 +34,7 @@ The model is trained using the complete engine histories from the training set a
 
 
 # Project Structure
-
+'''text
 MachineLearningNasaProject/
 
 ├── data/
@@ -56,7 +56,7 @@ MachineLearningNasaProject/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
+'''
 
 # Machine Learning Workflow
 
@@ -70,8 +70,8 @@ MachineLearningNasaProject/
 8. Interpret model predictions for XGBoost Regressor using SHAP
 
 
-# Model Improvements and Experiements Timeline
-
+# Model Improvements and Experiements Timeline 
+'''text
 Step    |       Experiment        |       Explanation       |    Result (MAE)
 ________|_________________________|_________________________|___________________
 
@@ -113,7 +113,7 @@ ________|_________________________|_________________________|___________________
 
 9.      | XGBoost Regressor       | Tuned trees, depth and  | 12.77
 Kept    |                         | learning rate.          |
-
+'''
 
 # Model Explainability 
 
